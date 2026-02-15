@@ -1,0 +1,3 @@
+# System packages for Streamlit Cloud (optional; for OCR on scanned PDFs)
+# Uncomment if you need pdf2image OCR:
+# poppler-utils
